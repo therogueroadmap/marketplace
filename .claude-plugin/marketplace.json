@@ -34,6 +34,13 @@
       "source": { "source": "github", "repo": "therogueroadmap/rogue-heroku-ops" },
       "author": { "name": "The Rogue Roadmap", "email": "contact@therogueroadmap.com" },
       "category": "operations"
+    },
+    {
+      "name": "rogue-full-auto-dev",
+      "description": "Full Auto Dev (FAD): takes Jira tickets and sprints from spec to pull request across multiple repositories, with human checkpoints or fully unattended. Never merges. Requires rogue-workflow, the engineering plugin, an Atlassian MCP server and Python 3.12 or later.",
+      "source": { "source": "github", "repo": "therogueroadmap/rogue-full-auto-dev" },
+      "author": { "name": "The Rogue Roadmap", "email": "contact@therogueroadmap.com" },
+      "category": "development"
     }
   ]
 }
