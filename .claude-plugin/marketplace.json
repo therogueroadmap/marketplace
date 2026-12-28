@@ -41,6 +41,13 @@
       "source": { "source": "github", "repo": "therogueroadmap/rogue-full-auto-dev" },
       "author": { "name": "The Rogue Roadmap", "email": "contact@therogueroadmap.com" },
       "category": "development"
+    },
+    {
+      "name": "rogue-advisor",
+      "description": "A replacement for the Claude Code advisor: a read-only reviewer on a stronger model that reads a packet condensed by a script for the moment of the consultation. Requires Node.js 18 or later.",
+      "source": { "source": "github", "repo": "therogueroadmap/rogue-advisor" },
+      "author": { "name": "The Rogue Roadmap", "email": "contact@therogueroadmap.com" },
+      "category": "development"
     }
   ]
 }
