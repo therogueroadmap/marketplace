@@ -24,6 +24,7 @@ each plugin lives in its own repository.
 | `multisession-dev-plugin` | In progress (needs `rogue-workflow`) | [therogueroadmap/multisession-dev-plugin](https://github.com/therogueroadmap/multisession-dev-plugin) |
 | `rogue-heroku-ops` | In progress | [therogueroadmap/rogue-heroku-ops](https://github.com/therogueroadmap/rogue-heroku-ops) |
 | `rogue-full-auto-dev` | In progress (needs `rogue-workflow`) | [therogueroadmap/rogue-full-auto-dev](https://github.com/therogueroadmap/rogue-full-auto-dev) |
+| `rogue-advisor` | In progress | [therogueroadmap/rogue-advisor](https://github.com/therogueroadmap/rogue-advisor) |
 
 ### Mods
 
